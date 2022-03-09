@@ -1,1 +1,1 @@
-A continuacion se presenta el modelo de datos con el cual opera el sistema
+A continuación se presenta el modelo de datos con el cual opera el sistema
